@@ -65,6 +65,9 @@ Project Overview
 
 Multi-Widget is a C++ application designed to integrate multiple interactive widgets into a single software solution. The project focuses on reusable components and user interaction through a graphical interface.
 
+<img width="1281" height="551" alt="image" src="https://github.com/user-attachments/assets/0d6637cd-6c5f-4fe2-8877-6235f682f875" />
+
+
 Technologies Used
 C++
 GUI Development
