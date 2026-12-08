@@ -104,6 +104,9 @@ Project Overview
 
 The Final Project serves as the culmination of my programming coursework. It combines multiple concepts learned throughout the program, including software design, programming logic, debugging, testing, and implementation.
 
+<img width="662" height="680" alt="image" src="https://github.com/user-attachments/assets/49d6bcb2-e89a-45e8-a689-26f8be693898" />
+
+
 Technologies Used
 C++
 Software Development Practices
